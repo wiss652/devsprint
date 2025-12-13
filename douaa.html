@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildera.</title>
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font (Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+    <!-- ======  START OF THE NAVBAR SECTION  ====== -->
+    <header class="navbar">
+        <!-- Logo -->
+        <div class="logo">Wildera.</div>
+
+        <!-- Navigation links -->
+        <nav class="nav-links">
+            
+            
+            <a href="#Home">Home</a>
+            <a href="#Destinations">Destinations</a>
+            <a href="#Offers">Offers</a>
+            <a href="#Reviews">Reviews</a>
+            <a href="#Contact">Contact</a>
+             <div class="menu-toggle">☰</div>
+        </nav>
+
+        <!-- BOOKNOW button -->
+        <button class="book_now-btn">Book Now</button>
+    </header> 
+    <!-- END OF THE NAVBAR SECTION -->
+     <main>
+     <!-- ====== START OF THE HERO SECTION ====== -->
+    <section class="hero">
+        <!-- Overlay for better text readability -->
+        <div class="hero-overlay"></div>
+
+        <!-- Hero content -->
+        <div class="hero-content">
+            <h1>
+                Unlock Your <br>
+                Next <span>Adventure</span>
+            </h1>
+
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Ut et massa mi. Aliquam in hendrerit urna.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="learnmore-btn">Learn more</button>
+                <button class="book_now-btn">Book Now</button>
+            </div>
+        </div>
+    </section> <!-- END OF THE HERO SECTION -->
+
+    <!-- ====== START OF THE REVIEW SECTION ====== -->
+    <section>
+        <!-- Container for the entire review section -->
+    <section class="reviews-section">
+        <!-- Top-left text -->
+        <div class="reviews-header">
+            <span class="small-text">Reviews</span>
+            <h2 class="main-title">
+                See What People <br>
+                Are <span class="highlight">Saying</span>
+            </h2>
+        </div>
+
+        <!-- Review card and image container -->
+        <div class="review-container">
+            <!-- Review Card -->
+            <div class="review-card">
+                <p class="review-author">SISTA Ghada</p>
+                <div class="specheader">
+                    <h2 class="review-place">Weave Studios – Kai Tak</h2>
+                </div>
+                
+                
+                <div class="star-rating"></div>
+                 
+                <!-- Star rating -->
+                
+                <!-- Review text -->
+                <p class="review-text">
+                    <span class="boldtext">“A real sense of community, nurtured”</span>
+                    <br>
+                    <span class="grey_fontcolor">Really appreciate the help and support from the staff during these tough times. Shoutout to Katie for helping me always, even when I was out of the country. And always available when needed.</span>
+                </p>
+
+                <!-- Google logo -->
+                <div class="google-logo">
+                    <img src="images/Google-logo.svg" alt="Google Logo">
+                    
+                </div>
+
+                <!-- Arrows for navigation -->
+                <div class="arrows">
+                    <img src="images/Left-arrow.svg" alt="Previous" class="arrow left" onclick="prevReview()">
+                    <img src="images/Right-arrow.svg" alt="Next" class="arrow right" onclick="nextReview()">
+                    
+                </div>
+            </div>
+
+            <!-- Image next to review -->
+            <div class="review-image">
+                <img src="images/Image_ofreview_section.svg" alt="Review Image">
+            </div>
+        </div>
+
+    </section>
+
+    </main>
+    <!-- Link JS -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
